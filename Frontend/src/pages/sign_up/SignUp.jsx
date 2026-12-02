@@ -4,22 +4,33 @@ import nameImage from "../../assets/fullnameIcon.png"
 import phoneImage from "../../assets/phone.png"
 import lockImage from "../../assets/lock.png"
 import mailImage from "../../assets/mail.png"
+import { useState } from "react"
 
 export default function SignUpPage(){
+
+	const [remembername, setRememberName] = useState()
+	const [rememberphone, setRememberPhone]= useState()
+	const [remembermail, setRememberMail] = useState()
+	const [rememberpassword, setRememberPassword]= useState()
+	const [remembercpassword, setRememberCPassword]= useState()
+
 	return(
 	<div className="signup-container">
 		<div className="title-wrapper">
 			<p>Pregatit sa devii influencer IT?</p>
 		</div>
 		<div className="inputs-wrapper">
-			<InputSign text={'Full name'} image={nameImage}></InputSign>
-			<InputSign text={'Phone number'} image={phoneImage}></InputSign>
-			<InputSign text={'E-mail'} image={mailImage}></InputSign>
-			<InputSign text={'Password'} image={lockImage}></InputSign>
-			<InputSign text={'Confirm Password'} image={lockImage}></InputSign>
+			<InputSign text={'Full name'} image={nameImage} setThing={setRememberName}></InputSign>
+			<InputSign text={'Phone number'} image={phoneImage} setThing={setRememberPhone}></InputSign>
+			<InputSign text={'E-mail'} image={mailImage} setThing={setRememberMail}></InputSign>
+			<InputSign text={'Password'} image={lockImage} setThing={setRememberPassword}></InputSign>
+			<InputSign text={'Confirm Password'} image={lockImage} setThing={setRememberCPassword}></InputSign>
 		</div>
 		<div className="button-wrapper">
-			<button>
+			<button
+			onClick={()=>{
+				console.log(remembername, ">>>>", rememberphone, ">>>>", remembermail, ">>>>", rememberpassword, ">>>>", remembercpassword)
+			}}>
 				Sign Up
 			</button>
 		</div>
