@@ -1,5 +1,6 @@
 import "./input.css"
 import lockImage from "../../../assets/lock.png"
+import mailImage from "../../../assets/mail.png"
 export default function InputSign(props){
 
     const {text, image, setThing} = props
@@ -8,7 +9,7 @@ export default function InputSign(props){
         setThing(e.target.value);
     }
 
-    const text_type = (image == lockImage ? 'password' : 'text') 
+    const text_type = (image == lockImage ? ('password') : ((image == mailImage) ? ('email') : ('text')))
 
     return(
         <div className="input-wrapper">

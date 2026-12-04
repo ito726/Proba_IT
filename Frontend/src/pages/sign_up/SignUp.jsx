@@ -14,6 +14,23 @@ export default function SignUpPage(){
 	const [rememberpassword, setRememberPassword]= useState()
 	const [remembercpassword, setRememberCPassword]= useState()
 
+
+	const server = 'http://localhost:2134'
+	async function handlessignup(nume, parola, tele, mail) {
+		const requestBody ={
+            name: nume,
+			parola: parola,				
+			phone: tele,
+			email: mail
+        }
+		const userInfo = await fetch(server + '/user-post', {
+			method: 'POST',
+			headers:{'content-type': 'application/json'},
+			body: JSON.stringify(requestBody)
+		})
+
+		console.log(userInfo);
+	}
 	return(
 	<div className="signup-container">
 		<div className="title-wrapper">
@@ -29,7 +46,14 @@ export default function SignUpPage(){
 		<div className="button-wrapper">
 			<button
 			onClick={()=>{
-				console.log(remembername, ">>>>", rememberphone, ">>>>", remembermail, ">>>>", rememberpassword, ">>>>", remembercpassword)
+				if (rememberpassword == remembercpassword) {
+					handlessignup(remembername,rememberpassword,rememberphone,remembermail)
+					console.log(remembername, ">>>>", rememberphone, ">>>>", remembermail, ">>>>", rememberpassword, ">>>>", remembercpassword)
+				}
+				//else
+					//<p id='error'>Password doesn't match</p>
+				
+				for( i in "")
 			}}>
 				Sign Up
 			</button>
