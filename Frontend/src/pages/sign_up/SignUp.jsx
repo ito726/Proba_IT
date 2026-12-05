@@ -16,21 +16,46 @@ export default function SignUpPage(){
 
 
 	const server = 'http://localhost:2134'
-	async function handlessignup(nume, parola, tele, mail) {
+
+	/*async function verifsignup(nume, tele, mail) {
 		const requestBody ={
-            name: nume,
-			parola: parola,				
+			name: nume,			
 			phone: tele,
 			email: mail
-        }
-		const userInfo = await fetch(server + '/user-post', {
+		}
+
+		const userExist = await fetch(server + '/user-check', {
 			method: 'POST',
 			headers:{'content-type': 'application/json'},
 			body: JSON.stringify(requestBody)
 		})
 
+		const data = await userExist.json();
+		console.log(userExist);
+		return data.exists;
+	}
+	*/
+	async function handlessignup(nume, parola, tele, mail) {
+		const requestBody ={
+			name: nume,
+			parola: parola,				
+			phone: tele,
+			email: mail
+		}
+
+		//const respons = await verifsignup(nume, tele, mail);
+
+		//if(!respons){
+			const userInfo = await fetch(server + '/user-post', {
+				method: 'POST',
+				headers:{'content-type': 'application/json'},
+				body: JSON.stringify(requestBody)
+			})
+		//}
+
 		console.log(userInfo);
 	}
+
 	return(
 	<div className="signup-container">
 		<div className="title-wrapper">
@@ -53,7 +78,6 @@ export default function SignUpPage(){
 				//else
 					//<p id='error'>Password doesn't match</p>
 				
-				for( i in "")
 			}}>
 				Sign Up
 			</button>

@@ -1,0 +1,121 @@
+.profile-container{
+	width: 800px;
+	height: 800px;
+	border-radius: 7.8px;
+	justify-content: space-around;
+	border: 50%;
+	position: fixed;
+	background-color: blue;
+}
+
+.text-wrapper{
+	width: 100%;
+	height: 20%;
+	display: flex;
+	align-items: flex-end;
+	flex-direction: column;
+	border-bottom:solid white;
+	gap: 7px;
+}
+
+.username-wrapper {
+	top: 7%;
+	height: 50%;
+	width: 80%;
+	font-family: Montserrat;
+	font-weight: 600;
+	font-style: SemiBold;
+	font-size: 48px;
+	leading-trim: NONE;
+	line-height: 100%;
+	letter-spacing: 0%;
+	color: white;
+	text-decoration: underline;
+	border: 10%;
+	position: relative;
+}
+
+.subs-wrapper {
+	height: 50%;
+	width: 80%;
+	font-family: Montserrat;
+	font-weight: 600;
+	font-style: SemiBold;
+	font-size: 24px;
+	leading-trim: NONE;
+	line-height: 100%;
+	letter-spacing: 0%;
+	color: white;
+	justify-content: center;
+}
+
+.vlogs-title {
+	color: white;
+	font-family: Montserrat;
+	font-weight: 700;
+	font-style: Bold;
+	font-size: 32px;
+	leading-trim: NONE;
+	line-height: 100%;
+	letter-spacing: 0%;
+	text-align: center;
+}
+
+.buttons-edit {
+	height: 5%;
+	width: 100%;
+	justify-content: space-between;
+	display: flex;
+	flex-direction: row;
+	position: relative;
+	top: 1%;
+}
+
+.button-edit {
+	width: 10%;
+	height: 100%;
+	border: none;
+	border-radius: 7.8px;
+	angle: 0 deg;
+	opacity: 1;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+	color: white;
+	font-size: 85%;
+	background-color: #4D4D4D;
+	font-family: Montserrat;
+	font-weight: 600;
+	font-style: SemiBold;
+	leading-trim: NONE;
+	line-height: 100%;
+	letter-spacing: 0%;
+	text-align: center;
+}
+
+.vlogs-wrapper{
+	display: flex;
+	flex-direction: row;
+	height: 90%;
+	width: 100%;
+	gap: 3%;
+	position: relative;
+	top: 2%;
+}
+
+.vlog-wrapper{
+	height: 20%;
+	width: 30%;
+	gap: 5px;
+	border-radius: 7.8%;
+	background-color: red;
+}
+
+#a1{
+	height: 20%;
+	width: 30%;
+}
+#a2{
+	height: 20%;
+	width: 30%;
+}

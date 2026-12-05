@@ -1,5 +1,5 @@
 import express from "express"
-import mongoose from "mongoose"
+import mongoose, { Schema } from "mongoose"
 import cors from "cors"
 
 const app = express();
@@ -16,7 +16,9 @@ const userSchema = new mongoose.Schema({
     name: String,
     parola: String,
     phone: String,
-    email: String
+    email: String,
+    subs: Number,
+    vlogs: Number
 })
 
 const userModel = new mongoose.model('users', userSchema);
@@ -35,6 +37,34 @@ app.post("/user-post", (req,res) => {
 })
 
 
+app.post("/user-check", async (req,res) => {
+
+    console.log(req.body)
+    const userExist = await userModel.findOne({name: req.body.name}, {phone: req.body.phone}, {email: req.body.email})
+    
+    if(userExist)
+        res.status(200).send({exists:true})
+    else
+        res.status(200).send({exists:false})
+})
+
+
+const vlogSchema = new mongoose.Schema({
+    name: String,
+    creator: String, 
+    likes: Number
+})
+
+const creatorSchema = new mongoose.Schema({
+    idUser: {
+        type: Schema.Types.ObjectId,
+        ref: 'userSchema'
+    }
+    idVlog: {
+        type: Schema.Types.ObjectId,
+        ref: 'vlogSchema'
+    }
+})
 
 app.listen(PORT, () => {
     console.log("Viata like");

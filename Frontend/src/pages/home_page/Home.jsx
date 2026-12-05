@@ -1,6 +1,6 @@
-import "./MainPage.css"
+import "./Home.css"
 
-export default function MainPage(){
+export default function HomePage(){
 
     return (
 
