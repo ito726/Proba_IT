@@ -1,0 +1,55 @@
+.vlogWatch-container{
+	border-radius: 7.8px;
+	justify-content: space-around;
+	position: fixed;
+	background-color: blue;
+	justify-content: center;
+	width: 1022px;
+	height: 700px;
+	angle: 0 deg;
+	opacity: 1;
+	align-items: center;
+	flex-direction: column;
+}
+
+.video-wrapper{
+	width: 100%;
+	height: 40%;
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	gap: 7px;
+	background-color: #4469FF;
+	position: relative;
+	top: 10%;
+	border-radius: 7.8px;
+	justify-content: center;
+}
+
+
+.vlogWatchTitle-wrapper {
+	height: 20%;
+	width: 50%;
+	font-family: Montserrat;
+	font-weight: 600;
+	font-style: SemiBold;
+	font-size: 24px;
+	leading-trim: NONE;
+	line-height: 100%;
+	letter-spacing: 0%;
+	color: white;
+	justify-content: center;
+	background-color: red;
+}
+
+.vlog-title {
+	color: white;
+	font-family: Montserrat;
+	font-weight: 700;
+	font-style: Bold;
+	font-size: 32px;
+	leading-trim: NONE;
+	line-height: 100%;
+	letter-spacing: 0%;
+	text-align: center;
+}

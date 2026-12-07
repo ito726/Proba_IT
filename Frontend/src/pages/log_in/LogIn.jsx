@@ -8,6 +8,27 @@ export default function LogInPage(){
 
 	const [remembermail, setRememberMail] = useState()
 	const [rememberpassword, setRememberPassword]= useState()
+
+
+	const server = 'http://localhost:2134'
+
+	async function verifuser(mail, parola) {
+		const requestBody ={
+			email: mail,
+			parola: parola
+		}
+
+		const userExist = await fetch(server + '/user-check', {
+			method: 'POST',
+			headers:{'content-type': 'application/json'},
+			body: JSON.stringify(requestBody)
+		})
+
+		const data = await userExist.json();
+		console.log(userExist);
+		return data.exists;
+	}
+
 	return(
 	<div className="login-container">
 		<div className="title-wrapper">
@@ -20,7 +41,12 @@ export default function LogInPage(){
 		<div className="button-wrapper">
 			<button
 			onClick={()=>{
-				console.log(remembermail, ">>>>", rememberpassword, ">>>>")
+				const verif = verifuser(remembermail,rememberpassword);
+				if(verif)
+					console.log("Gasit. Bravo, ai cont!");
+				else
+					console.log("Ce cauti aici??!")
+				console.log(remembermail, ">>>>", rememberpassword)
 			}}>
 				Log IN
 			</button>

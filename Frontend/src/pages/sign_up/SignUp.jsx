@@ -17,7 +17,7 @@ export default function SignUpPage(){
 
 	const server = 'http://localhost:2134'
 
-	/*async function verifsignup(nume, tele, mail) {
+	async function verifsignup(nume, tele, mail) {
 		const requestBody ={
 			name: nume,			
 			phone: tele,
@@ -34,7 +34,6 @@ export default function SignUpPage(){
 		console.log(userExist);
 		return data.exists;
 	}
-	*/
 	async function handlessignup(nume, parola, tele, mail) {
 		const requestBody ={
 			name: nume,
@@ -43,15 +42,15 @@ export default function SignUpPage(){
 			email: mail
 		}
 
-		//const respons = await verifsignup(nume, tele, mail);
+		const respons = await verifsignup(nume, tele, mail);
 
-		//if(!respons){
+		if(!respons){
 			const userInfo = await fetch(server + '/user-post', {
 				method: 'POST',
 				headers:{'content-type': 'application/json'},
 				body: JSON.stringify(requestBody)
 			})
-		//}
+		}
 
 		console.log(userInfo);
 	}

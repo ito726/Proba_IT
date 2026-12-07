@@ -1,0 +1,19 @@
+.inputUpload-wrapper{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 2px solid white;
+    position: relative;
+}
+
+.inputUpload{
+    height: 70%;
+    width: 80%;
+    border:none;
+    background: none;
+    color: white;
+    position: relative;
+    top: 10%;
+}
+
