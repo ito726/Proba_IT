@@ -17,3 +17,16 @@ You can also try [the experimental native React Compiler support in plugin-react
 ## Expanding the Oxlint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+
+Frontend:
+Am creat mai multe pagini(log in etc). Am experimentat cu css ca sa imi fie cat mai aproiat cu modelul de pe figma.
+
+Backend:
+Am creat functii pentru a verifica daca utilizatorul este logat, daca exista in baza de date etc.
+
+(O sa continui proba si dupa expirarea termenului. Am invatat multe si pana acum si as vrea as contiui).
+
+
+Am invatat cum sa lucrez in frontend ( cum sa creez proprile clase, cum sa adaug imagini, cu sa modific pozitia diverselor obiecte) si
+in backend (cum sa creeze si sa modific o baza de date, functii si variabile)

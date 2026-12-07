@@ -97,7 +97,7 @@ app.post("/login", async (req, res) => {
     } else{
         res.status(401).send({ loggedIn: false });
     }
-}
+})
 
 app.post("/is-logged-in", async (req, res) => {
     if (!req.session || !req.session.userId) {
@@ -116,7 +116,7 @@ app.post("/is-logged-in", async (req, res) => {
 });
 
 
-
 app.listen(PORT, () => {
     console.log("Viata like");
 })
+

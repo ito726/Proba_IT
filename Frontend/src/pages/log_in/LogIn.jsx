@@ -12,23 +12,34 @@ export default function LogInPage(){
 
 	const server = 'http://localhost:2134'
 
-	async function verifuser(mail, parola) {
-		const requestBody ={
-			email: mail,
-			parola: parola
-		}
+	async function checkLoggedIn() {
+        const userExist = await fetch(server + '/is-logged-in', {
+            method: 'POST',
+            credentials: 'include',
+            headers:{'content-type': 'application/json'}
+        })
 
-		const userExist = await fetch(server + '/user-check', {
-			method: 'POST',
-			headers:{'content-type': 'application/json'},
-			body: JSON.stringify(requestBody)
-		})
+        const data = await userExist.json();
+        console.log(data);
+        return data.loggedIn;
+    }
 
+    async function verifuser(mail, parola) {
+        const requestBody ={
+            email: mail,
+            parola: parola
+        }
+
+        const userExist = await fetch(server + '/login', {
+            method: 'POST',
+            credentials: 'include',
+            headers:{'content-type': 'application/json'},
+            body: JSON.stringify(requestBody)
+        })
 		const data = await userExist.json();
-		console.log(userExist);
-		return data.exists;
+        console.log(userExist);
+        return data.loggedIn;
 	}
-
 	return(
 	<div className="login-container">
 		<div className="title-wrapper">
