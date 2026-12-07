@@ -30,3 +30,8 @@ Am creat functii pentru a verifica daca utilizatorul este logat, daca exista in 
 
 Am invatat cum sa lucrez in frontend ( cum sa creez proprile clase, cum sa adaug imagini, cu sa modific pozitia diverselor obiecte) si
 in backend (cum sa creeze si sa modific o baza de date, functii si variabile)
+
+Am intaminat mai multe probleme la backend, dar mentorul m-a ajutat sa le clarific.
+
+A fost o experienta foarte placut. Am intalnit persoane noi cu care am lucruri in comun si cu care mi-a placut sa vorbesc.
+M-am distrat!
